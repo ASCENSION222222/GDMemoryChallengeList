@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geometry Dash Memory Challenge List</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .level-card {
+            transition: all 0.3s ease;
+            border-left: 5px solid #f59e0b;
+            height: 120px;
+            display: flex;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .level-card.expanded {
+            height: auto;
+        }
+        .level-details {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .level-card.expanded .level-details {
+            max-height: 500px;
+        }
+        .youtube-embed {
+            width: 100%;
+            height: 315px;
+            margin-top: 16px;
+            display: none;
+        }
+        .level-card.expanded .youtube-embed {
+            display: block;
+        }
+        .level-card:nth-child(1) {
+            height: 140px;
+        }
+        .level-card:nth-child(2) {
+            height: 135px;
+        }
+        .level-card:nth-child(3) {
+            height: 130px;
+        }
+        .level-card:nth-child(4) {
+            height: 125px;
+        }
+        .level-card:nth-child(6) {
+            height: 115px;
+        }
+        .level-card:nth-child(7) {
+            height: 110px;
+        }
+        .level-card:nth-child(8) {
+            height: 105px;
+        }
+        .level-card:nth-child(9) {
+            height: 100px;
+        }
+        .level-card:nth-child(10) {
+            height: 95px;
+        }
+        .level-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .youtube-thumbnail {
+            background-size: cover;
+            background-position: center;
+            width: 240px;
+            min-width: 240px;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <header class="bg-black py-6 shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-3xl font-bold text-yellow-400">GD Memory Challenge List</h1>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-yellow-400">MAIN LIST LEVELS</h2>
+            <div class="space-y-4">
+                <!-- Level 1 -->
+                <div class="level-card bg-gray-800 rounded-lg shadow-lg" data-aos="fade-up" onclick="this.classList.toggle('expanded')">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/AVR45t9pGnw/maxresdefault.jpg')"></div>
+                    <div class="p-4 w-full">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">1. Buzz Buzz</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">210 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> Any</p>
+                            <p><span class="font-semibold">ID:</span> 125078662</p>
+                            <p><span class="font-semibold">Verifier:</span> Nurindint3b</p>
+                            <p><span class="font-semibold">By:</span> Tasminean69</p>
+                        </div>
+                        <div class="level-details">
+                            <div class="youtube-embed">
+                                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AVR45t9pGnw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 2 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/Z7mNHVYc9nE/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">2. LOL</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">209 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> CBF</p>
+                            <p><span class="font-semibold">ID:</span> 124698328</p>
+                            <p><span class="font-semibold">Verifier:</span> foldedzero</p>
+                            <p><span class="font-semibold">By:</span> foldedzero</p>
+                        </div>
+                        <a href="https://youtu.be/Z7mNHVYc9nE" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 3 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/DBtSL1GOp_I/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">3. Colourful maze</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">208 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> Any</p>
+                            <p><span class="font-semibold">ID:</span> 125024802</p>
+                            <p><span class="font-semibold">Verifier:</span> Nuridint3b</p>
+                            <p><span class="font-semibold">By:</span> Nuridint3b</p>
+                        </div>
+                        <a href="https://youtu.be/DBtSL1GOp_I?si=UftUU2IwxlOPYdRU" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 4 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/jhgBebHNhDI/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">4. Spikefest</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">207 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> Any</p>
+                            <p><span class="font-semibold">ID:</span> 124783517</p>
+                            <p><span class="font-semibold">Verifier:</span> Nuridint3b</p>
+                            <p><span class="font-semibold">By:</span> Nuridint3b</p>
+                        </div>
+                        <a href="https://youtu.be/jhgBebHNhDI?si=cyu7kG359z0s63LU" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 5 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/k3JAhYtgGfo/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">5. veri possible map</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">206 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> Any</p>
+                            <p><span class="font-semibold">ID:</span> 125051930</p>
+                            <p><span class="font-semibold">Verifier:</span> d0rito_</p>
+                            <p><span class="font-semibold">By:</span> d0rito_</p>
+                        </div>
+                        <a href="https://youtu.be/k3JAhYtgGfo" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 6 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/fNACTz8ymFQ/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">6. Mcl free</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">205 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> CBF</p>
+                            <p><span class="font-semibold">ID:</span> 124647333</p>
+                            <p><span class="font-semibold">Verifier:</span> ultra821man</p>
+                            <p><span class="font-semibold">By:</span> ultra821man</p>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=fNACTz8ymFQ" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 7 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/4NlyxIPfJq8/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">7. ship mcl</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">204 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> Any</p>
+                            <p><span class="font-semibold">ID:</span> 124749182</p>
+                            <p><span class="font-semibold">Verifier:</span> Nuridint3b</p>
+                            <p><span class="font-semibold">By:</span> Nuridint3b</p>
+                        </div>
+                        <a href="https://youtu.be/4NlyxIPfJq8?si=Hx877yJ6puHvgISX" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 8 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/KlwqP5Aasto/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">8. 6memory7</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">203 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> 240</p>
+                            <p><span class="font-semibold">ID:</span> 124649392</p>
+                            <p><span class="font-semibold">Verifier:</span> void852</p>
+                            <p><span class="font-semibold">By:</span> void852</p>
+                        </div>
+                        <a href="https://youtu.be/KlwqP5Aasto" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 9 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/vxEqD9c8Jvk/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">9. Wave mcl</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">202 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> CBF</p>
+                            <p><span class="font-semibold">ID:</span> 124647172</p>
+                            <p><span class="font-semibold">Verifier:</span> TeabYT</p>
+                            <p><span class="font-semibold">By:</span> TeabYT</p>
+                            <p><span class="font-semibold">By:</span> TeabYT</p>
+                        </div>
+                        <a href="https://youtu.be/vxEqD9c8Jvk" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Level 10 -->
+                <div class="level-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="youtube-thumbnail" style="background-image: url('https://img.youtube.com/vi/1tNpX1TzAqc/maxresdefault.jpg')"></div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">10. First mcl level</h3>
+                            <span class="bg-yellow-500 text-black px-2 py-1 rounded text-sm font-bold">201 pts</span>
+                        </div>
+                        <div class="text-gray-300 mb-3">
+                            <p><span class="font-semibold">FPS:</span> CBF</p>
+                            <p><span class="font-semibold">ID:</span> 124632514</p>
+                            <p><span class="font-semibold">Verifier:</span> TeabYT</p>
+                        </div>
+                        <a href="https://youtu.be/1tNpX1TzAqc" target="_blank" class="inline-flex items-center bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+                            <i data-feather="youtube" class="mr-2"></i> Watch Verification
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black py-6 mt-12">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <p>© 2025 Geometry Dash Memory Challenge List. Not affiliated with RobTop Games.</p>
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="#" class="hover:text-yellow-400 transition"><i data-feather="twitter"></i></a>
+                <a href="#" class="hover:text-yellow-400 transition"><i data-feather="youtube"></i></a>
+                <a href="#" class="hover:text-yellow-400 transition"><i data-feather="discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init();
+        feather.replace();
+        
+        // Close other expanded cards when opening a new one
+        document.querySelectorAll('.level-card').forEach(card => {
+            card.addEventListener('click', function() {
+                document.querySelectorAll('.level-card').forEach(otherCard => {
+                    if (otherCard !== this && otherCard.classList.contains('expanded')) {
+                        otherCard.classList.remove('expanded');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
